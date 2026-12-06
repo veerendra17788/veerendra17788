@@ -28,7 +28,7 @@
 - 💬 Ask me about: SQL, query optimization, stored procedures, DSA
 - 🏅 Solved 50+ SQL problems on [LeetCode](https://leetcode.com/u/veeru1212/) · HackerRank SQL certified
 - 🌎 Languages: English, Hindi, Telugu
-- 📍 India
+- 📍 Hyderabad, India
 - 📫 Reach me at: [vk7032332758@gmail.com](mailto:vk7032332758@gmail.com)
 
 ## 🛠️ Tech Stack
